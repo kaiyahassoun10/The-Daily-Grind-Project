@@ -22,17 +22,20 @@ li {
 }
 
 nav {
+    background-image: linear-gradient(to left, #f6f1eb 30%, transparent 65%);
+    background-color: rgba(246, 241, 235, 0.6);
     display: flex;
     justify-content: space-between;
+    align-items: center;
     margin: 0 auto;
     height: 100px;
     width: 100%;
-    max-width: 1000px;
-    padding: 18px 32px;
+    max-width: 1400px;
+    padding: 8px 32px;
 }
 
-.personal__logo h1 {
-    letter-spacing: 3.9px;
+.personal__logo div {
+    letter-spacing: 4px;
     font-weight: 600;
     font-size: 20px;
 }
@@ -82,4 +85,52 @@ nav {
 .link__hover-effect:hover:after {
     width: 100%;
     left: 0;
+}
+
+header {
+    padding: 60px 32px;
+    background-image: linear-gradient(to right, #f6f1eb 30%, transparent 65%),
+    url('/assets/daily-grind-asset-kit/assets/hero-coffee.jpg');
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: contain;
+    min-height: 400px;
+}
+
+header h1 {
+    font-family: 'Cormorant Garamond', sans-serif;
+    font-weight: 800;
+    font-size: 56px;
+}
+
+.header__para {
+    font-weight: 400;
+    font-size: 16px;
+    margin-top: 8px;
+    margin-bottom: 24px;
+    width: 39%;
+}
+
+.header__button {
+    display: flex;
+    align-items: center;
+    background-color: #4d321c;
+    border: none;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 10px;
+}
+
+.header__img--icon {
+    width: 16px;
+    height: 100%;
+    margin: 0 6px;
+}
+
+#landing {
+    background-image: linear-gradient(to right, #f6f1eb 30%, transparent 65%),
+    url('/assets/daily-grind-asset-kit/assets/hero-coffee.jpg');
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: cover;
 }
