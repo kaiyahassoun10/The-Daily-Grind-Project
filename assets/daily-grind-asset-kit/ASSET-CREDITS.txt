@@ -1,0 +1,6 @@
+Project: The Daily Grind — fictional portfolio concept
+Design reference and drink imagery: generated using ChatGPT, then cropped from the generated mockup.
+Suggested fonts: Cormorant Garamond and DM Sans (Google Fonts; SIL Open Font License). Fonts are linked rather than bundled. Retain original license notices if distributing font files.
+Social icon crops: from the generated mockup, for visual practice only; use official assets and follow brand guidelines for real commercial sites.
+Arrow: simple original SVG.
+Present the finished website as an AI-assisted design concept recreated in HTML/CSS by Code by Ky, not as paid client work.

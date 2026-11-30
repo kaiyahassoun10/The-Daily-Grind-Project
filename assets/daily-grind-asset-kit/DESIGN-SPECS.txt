@@ -1,0 +1,64 @@
+THE DAILY GRIND — CODE BY KY
+HTML/CSS practice project | Fictional café concept
+
+REFERENCE
+Open design-reference.png (1536 x 1024 px). All image measurements below refer to this desktop mockup, not fixed dimensions for responsive layouts.
+
+IMAGES
+assets/hero-coffee.jpg — 876 x 482, original right-side crop. The mockup is a flattened image, so its full-width photo without overlaid text is unavailable. Use a warm cream left panel and blend it into this image with a CSS linear gradient for a similar effect. No need to recreate the existing text as an image.
+assets/vanilla-latte.jpg — 199 x 193
+assets/caramel-cold-brew.jpg — 201 x 193
+assets/matcha-latte.jpg — 200 x 193
+The three menu photos are extracted directly from the mockup and retain their rounded-corner edges. They are small reference assets, not full-resolution photography.
+Social icons: small transparent PNGs extracted from the mockup; for a real client, use approved official brand assets and working links. Arrow-right.svg is a simple decorative arrow.
+
+FONTS (close matches, not exact font identification)
+Cormorant Garamond, 500 or 600: headings and drink names.
+DM Sans, 400 to 600: navigation, body, prices, and letter-spaced wordmark.
+Google Fonts links:
+https://fonts.google.com/specimen/Cormorant+Garamond
+https://fonts.google.com/specimen/DM+Sans
+Suggested stylesheet URL: https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500;600&display=swap
+
+PALETTE (approximate matching hex values)
+Main cream: #F6F1EB
+Hero light cream: #F5EDE7
+Card background: #F0E9E2
+Dark headline: #2C1D11
+Body text: #302820
+Button espresso: #4D321C
+Price/accent brown: #814B27
+Thin divider: #D9CFC4
+
+DESKTOP MEASUREMENTS (approximate at 1536px width)
+Header: 98px high; horizontal padding 80px
+Hero: 482px high; text begins 90px from left
+Hero headline: 76–80px; line-height about 1.05
+Hero body: 23px; button height 56px; button radius 16px
+Menu heading: 50px; card row horizontal margin 89px; gap 25px
+Menu cards: ~440px wide and 193px high; image width ~200px; radius 16px
+Drink names: ~30px; descriptions: ~16px; prices: ~23px
+Footer: ~80px high; thin top border; horizontally aligned content
+
+LAYOUT
+Header: logo text, navigation links, Order Now button.
+Hero: label, h1, paragraph, CTA; separate right-side photo.
+Menu: centered heading with thin decorative lines, then three horizontal cards.
+Footer: text logo, business hours, social links.
+Use Flexbox, responsive widths, max-width and wrapping. For narrow screens, stack hero columns and menu cards.
+
+COPY
+THE DAILY GRIND / CAFÉ & COFFEE BAR
+Home | Menu | About | Visit | Order Now
+CAFÉ & COFFEE BAR
+Good Coffee / Better Moments
+Specialty coffee, fresh pastries, and a space to slow down.
+View the Menu
+Our Favorites
+Vanilla Latte — Espresso, steamed milk and vanilla. — $5.50
+Caramel Cold Brew — Smooth cold brew with house-made caramel. — $6.00
+Matcha Latte — Ceremonial-grade matcha with steamed milk. — $5.75
+THE DAILY GRIND | Open Daily | 7:00 AM – 7:00 PM
+
+SCOPE
+This is a static HTML/CSS practice project. The menu CTA can scroll to the menu. Do not present ordering, social accounts or separate pages as functional unless implemented. Use the design reference to practice building your own code; no finished HTML/CSS is supplied.

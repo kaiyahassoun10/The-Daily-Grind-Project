@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans', sans-serif;
+}
+
+h1, h2, h3, p {
+    color: #2c1d11;
+}
+
+a {
+    text-decoration: none;
+    position: relative;
+}
+
+li {
+    list-style-type: none;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    height: 100px;
+    width: 100%;
+    max-width: 1000px;
+    padding: 18px 32px;
+}
+
+.personal__logo h1 {
+    letter-spacing: 3.9px;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.personal__logo p {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2.0px;
+}
+
+.nav__link--list {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    gap: 48px;
+}
+
+.nav__link--anchor {
+    color: #2c1d11;
+    text-decoration: none;
+    font-weight: 400;
+}
+
+.nav__link--anchor-primary {
+    background-color: #4d321c;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 10px;
+    transition: all 300ms ease;
+}
+
+.nav__link--anchor-primary:hover {
+    background-color: #693d20;
+}
+
+.link__hover-effect:after {
+    content: "";
+    position: absolute;
+    height: 1.5px;
+    background-color: #814b27;
+    width: 0;
+    bottom: -3px;
+    right: 0;
+    transition: all 300ms ease;
+}
+
+.link__hover-effect:hover:after {
+    width: 100%;
+    left: 0;
+}
