@@ -22,16 +22,14 @@ li {
 }
 
 nav {
-    background-image: linear-gradient(to left, #f6f1eb 30%, transparent 65%);
+    background-image: linear-gradient(to left, #dfd5ca 30%, transparent 65%);
     background-color: rgba(246, 241, 235, 0.6);
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin: 0 auto;
-    height: 100px;
     width: 100%;
-    max-width: 1400px;
-    padding: 8px 32px;
+    padding: 18px 24px;
 }
 
 .personal__logo div {
@@ -88,18 +86,14 @@ nav {
 }
 
 header {
-    padding: 60px 32px;
-    background-image: linear-gradient(to right, #f6f1eb 30%, transparent 65%),
-    url('/assets/daily-grind-asset-kit/assets/hero-coffee.jpg');
-    background-repeat: no-repeat;
-    background-position: right center;
-    background-size: contain;
+    display: flex;
+    align-items: stretch;
     min-height: 400px;
 }
 
 header h1 {
-    font-family: 'Cormorant Garamond', sans-serif;
-    font-weight: 800;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
     font-size: 56px;
 }
 
@@ -108,7 +102,8 @@ header h1 {
     font-size: 16px;
     margin-top: 8px;
     margin-bottom: 24px;
-    width: 39%;
+    width: 96%;
+    line-height: 1.5;
 }
 
 .header__button {
@@ -119,18 +114,47 @@ header h1 {
     color: white;
     padding: 10px 14px;
     border-radius: 10px;
+    transition: all 300ms ease;
 }
 
-.header__img--icon {
+.header__button:hover {
+    background-color: #693d20;
+    cursor: pointer;
+}
+
+.arrow__img {
     width: 16px;
     height: 100%;
     margin: 0 6px;
 }
 
 #landing {
-    background-image: linear-gradient(to right, #f6f1eb 30%, transparent 65%),
-    url('/assets/daily-grind-asset-kit/assets/hero-coffee.jpg');
-    background-repeat: no-repeat;
-    background-position: right center;
-    background-size: cover;
+    background: #f6f1eb;
+}
+
+.header__content {
+    width: 42%;
+    min-width: 0;
+    padding: 60px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:flex-start;
+}
+
+.header__photo {
+    width: 58%;
+    min-width: 0;
+    position: relative;
+}
+
+.header__photo img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    mask-image: linear-gradient(to right, transparent, black 30%);
 }
